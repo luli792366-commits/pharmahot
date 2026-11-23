@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-16 06:32 UTC",
+  "updated_at": "2026-11-23 07:41 UTC",
   "tox_nhp": [
     {
       "title": "FDA: Monoclonal Antibodies — Streamlined Nonclinical Safety Studies",
@@ -70,17 +70,6 @@
       "action": "Check whether biomarker strategy, assay validation, bridging or filing assumptions need to move earlier."
     },
     {
-      "title": "AI Pathology Bridges the Gap to NSCLC CDx Development - www.the-scientist.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWFdySVFBZ0FqYmdGbUg3MlMwblJSRVJCdEhXdDBQcGppMUhXNUZ3WGpOemI1X2VxT1hacXYwajlnOWV4UElVZFUtOW14WWkybWJXVXZqOGs3Nkgzb29BZGt0ekJyMXI0QkhQNVR0UHRrdTZfSmNFMXR5YXJnYUZWWnVlQkpBYm8wZERUOXI1bXRxVFk?oc=5",
-      "summary": "AI Pathology Bridges the Gap to NSCLC CDx Development &nbsp;&nbsp; www.the-scientist.com",
-      "date": "Fri, 02 Oct 2026 07:00:00 GMT",
-      "source": "Google News",
-      "lane": "CDx Development & Regulation",
-      "signal": "Cost / execution signal",
-      "impact": "May affect assay-development scope, testing volume, external lab/CRO spend or launch-readiness timing.",
-      "action": "Check CDx vendor plan, sample strategy, validation package and contingency budget."
-    },
-    {
       "title": "Guardant360 CDx Receives European Approval as Companion Diagnostic for Camizestrant in ESR1-Mutated Advanced Breast Cancer - OncLive",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcXpzb1pVUThERWp0eEl0cEZMN3ZOSXd3dXE4bUktVy16bjFEbktZTnE4aDg0Nm9aN0U5dXZUODhxQzZmOFpKZjVVZ0lUQ3g5djVnM0lWSnJOTGtxRnlqbUhzN1RsVWFiVkxQc2RSdjBYU2plMklHUHh6ZEQ3U0xUMGZQbHUyM09iMDM4dTRHUDRtVFJwV0NneXNYZnZ0dUxxd1BmX28tejQ3SGxtUEFoSFpOVk5VX0dXQXIzUU9wNVJiV2NGWXpLcDd2QWFwVUI2UTBXOGdsSmIwY0NKczdqaXNQSUNCQQ?oc=5",
       "summary": "Guardant360 CDx Receives European Approval as Companion Diagnostic for Camizestrant in ESR1-Mutated Advanced Breast Cancer &nbsp;&nbsp; OncLive",
@@ -96,17 +85,6 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN0VPeU93VVp2eVRhNFJXUVBYYnRHbEtMSV92V3JpcEpvMzhyTmV0TG81TDBsWFd0OE4yT0VhZ2RuU2t0NzltOUVEcEFSdjdzOFM5d2F2T1ZWeWJmX0hMYU93RkxNRDRHTEhDLU43OUE2eUZMbHcxWGFveDdwWHdJS0lmd2xKNGNZNmtfM3VnbzdWU0tjV3NEQkpwNlpHWEpZZndxcHdaME5hdC1CVGRzRHlVb2NfYkJ3UmxR?oc=5",
       "summary": "Collaboration Seeks to Develop Prostate Cancer Companion Diagnostic for Local Lab Testing &nbsp;&nbsp; Clinical Lab Products",
       "date": "Fri, 16 Oct 2026 07:00:00 GMT",
-      "source": "Google News",
-      "lane": "CDx Development & Regulation",
-      "signal": "Cost / execution signal",
-      "impact": "May affect assay-development scope, testing volume, external lab/CRO spend or launch-readiness timing.",
-      "action": "Check CDx vendor plan, sample strategy, validation package and contingency budget."
-    },
-    {
-      "title": "CellCarta, Waters Partner on Companion Diagnostics Development - GenomeWeb",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZmdnR0ZtSFc3dk5ncjhNUnlTVmdMZHY3bkdJWmxGbmU2b1ZSczZfVVlyQkYtLXkxTm9mSWgza1J2QkhTZU8zXzVJc3UwS01KeEpSYXFESjUxdkZCMFB1MGFGU0FUeUdGM1BRekhTWmR2QkFGc0RFa2ZFZVpzSGN2NjR2OWRzS2F5d3A2alFZOFNQZw?oc=5",
-      "summary": "CellCarta, Waters Partner on Companion Diagnostics Development &nbsp;&nbsp; GenomeWeb",
-      "date": "Mon, 05 Oct 2026 07:00:00 GMT",
       "source": "Google News",
       "lane": "CDx Development & Regulation",
       "signal": "Cost / execution signal",
@@ -158,15 +136,37 @@
       "action": "Check CDx vendor plan, sample strategy, validation package and contingency budget."
     },
     {
-      "title": "Facing Sluggish Sales, NanoString Plugs CDx Business Despite Losing Merck Deal - GenomeWeb",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUEJCRGNnTl9oc3hweHU3QVU2ZE5KNVFUNjBFRTFTMVh1Z3RmclpqdGZLVlZZTEpjWVd6R0tWVVJnNmxWTUhFUW5LZjdUUl8tdnk3WDdCMVFBRWJzSDZuTVpxQ2pSejBHQ0ZYRjM5REF0UVhMYUVCSUdwaDNGVml6MFZQemRka1FTU3hObU42ellONlJsVTZ4eUdCZ2JiZ2NXRjJla0FkanNnVUtPYnhDeHU5Y25vREhCVFE?oc=5",
-      "summary": "Facing Sluggish Sales, NanoString Plugs CDx Business Despite Losing Merck Deal &nbsp;&nbsp; GenomeWeb",
-      "date": "Thu, 05 Nov 2026 21:52:53 GMT",
+      "title": "What turns an AI pathology tool into a companion diagnostic? - Drug Discovery News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZnpJVktPVFl6cmhFOEpwY1RYb0tfSURvZXJhSDY1cTFPTUY1b1Y4TFNCQTdodEsxekVSNnRtcjZpMzVVWF9UUVR5SUdrZktmNmUtVVVHbE1TekQzY3IxWVBIYnBINnlmbjE2cDdYR2FrLVdrSjJwR0ZWUlR1MVlGR1dIZWVXX1lnMVhqWnNUc3IwSkdKMnhuMEQtZHRRT1JO?oc=5",
+      "summary": "What turns an AI pathology tool into a companion diagnostic? &nbsp;&nbsp; Drug Discovery News",
+      "date": "Thu, 01 Oct 2026 07:00:00 GMT",
       "source": "Google News",
       "lane": "CDx Development & Regulation",
       "signal": "Cost / execution signal",
       "impact": "May affect assay-development scope, testing volume, external lab/CRO spend or launch-readiness timing.",
       "action": "Check CDx vendor plan, sample strategy, validation package and contingency budget."
+    },
+    {
+      "title": "FDA Approves MSI Companion Diagnostic for Pembrolizumab in MSI-H Tumors - Oncology Nursing News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcV93SlUyNXFlVTR4d21uVlJPTmFVcnhRd3JVQjVWS2ctcjlKYlo4R0NWd183YzVNcUxYLTdRYmxVcHB3enJQTW9Dc1ozRjlXSTZPeVZTWHVvRmZBVUZCVjRMVTdxWHE3YnVva01FUlhBQVZrUUJrUFJYbXFYSFlnTnBHTVppcWN6NzlTU2FSQW51a05JM090cGZaUXZOc25oeG9OR0pYdjZnb2c?oc=5",
+      "summary": "FDA Approves MSI Companion Diagnostic for Pembrolizumab in MSI-H Tumors &nbsp;&nbsp; Oncology Nursing News",
+      "date": "Thu, 12 Nov 2026 08:00:00 GMT",
+      "source": "Google News",
+      "lane": "CDx Development & Regulation",
+      "signal": "Regulatory change",
+      "impact": "May change CDx evidence, timing, vendor scope or co-development requirements.",
+      "action": "Check whether biomarker strategy, assay validation, bridging or filing assumptions need to move earlier."
+    },
+    {
+      "title": "FDA Approves Promega OncoMate® MSI Dx Analysis System as Companion Diagnostic for KEYTRUDA® in MSI-High Solid Tumors - BioSpace",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObE4zV1gxd2c4UmNIZnBuMVdwZGYwcFFyZWc1dHRMaU9LUFpuLUFhOWRiT3lGTmdHdnN2SDRzQkVfc1NwcFB1clNseG9OUFpFN1BYeDhTUkloMmNFWkN4aDBOSzh1QVhDVG1wa2N2LWZJS2ZyQ29QRFJHSU4tY05FOVdkX1lzQjJCLUJIclZGMXBUaXZhX2RyeEFYVG1Ra3ZXZ21LSHA3SExDREljQzVIRHJ6Q3pTakxFd0l3aGx2SE5LRUM2SDNlUmI4a1dRd1VIM1d3S3RUTElFcW1RZmhvUGZDbDV4bXc5emc?oc=5",
+      "summary": "FDA Approves Promega OncoMate® MSI Dx Analysis System as Companion Diagnostic for KEYTRUDA® in MSI-High Solid Tumors &nbsp;&nbsp; BioSpace",
+      "date": "Tue, 10 Nov 2026 17:03:27 GMT",
+      "source": "Google News",
+      "lane": "CDx Development & Regulation",
+      "signal": "Regulatory change",
+      "impact": "May change CDx evidence, timing, vendor scope or co-development requirements.",
+      "action": "Check whether biomarker strategy, assay validation, bridging or filing assumptions need to move earlier."
     }
   ],
   "items": [
@@ -237,17 +237,6 @@
       "action": "Check whether biomarker strategy, assay validation, bridging or filing assumptions need to move earlier."
     },
     {
-      "title": "AI Pathology Bridges the Gap to NSCLC CDx Development - www.the-scientist.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWFdySVFBZ0FqYmdGbUg3MlMwblJSRVJCdEhXdDBQcGppMUhXNUZ3WGpOemI1X2VxT1hacXYwajlnOWV4UElVZFUtOW14WWkybWJXVXZqOGs3Nkgzb29BZGt0ekJyMXI0QkhQNVR0UHRrdTZfSmNFMXR5YXJnYUZWWnVlQkpBYm8wZERUOXI1bXRxVFk?oc=5",
-      "summary": "AI Pathology Bridges the Gap to NSCLC CDx Development &nbsp;&nbsp; www.the-scientist.com",
-      "date": "Fri, 02 Oct 2026 07:00:00 GMT",
-      "source": "Google News",
-      "lane": "CDx Development & Regulation",
-      "signal": "Cost / execution signal",
-      "impact": "May affect assay-development scope, testing volume, external lab/CRO spend or launch-readiness timing.",
-      "action": "Check CDx vendor plan, sample strategy, validation package and contingency budget."
-    },
-    {
       "title": "Guardant360 CDx Receives European Approval as Companion Diagnostic for Camizestrant in ESR1-Mutated Advanced Breast Cancer - OncLive",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcXpzb1pVUThERWp0eEl0cEZMN3ZOSXd3dXE4bUktVy16bjFEbktZTnE4aDg0Nm9aN0U5dXZUODhxQzZmOFpKZjVVZ0lUQ3g5djVnM0lWSnJOTGtxRnlqbUhzN1RsVWFiVkxQc2RSdjBYU2plMklHUHh6ZEQ3U0xUMGZQbHUyM09iMDM4dTRHUDRtVFJwV0NneXNYZnZ0dUxxd1BmX28tejQ3SGxtUEFoSFpOVk5VX0dXQXIzUU9wNVJiV2NGWXpLcDd2QWFwVUI2UTBXOGdsSmIwY0NKczdqaXNQSUNCQQ?oc=5",
       "summary": "Guardant360 CDx Receives European Approval as Companion Diagnostic for Camizestrant in ESR1-Mutated Advanced Breast Cancer &nbsp;&nbsp; OncLive",
@@ -263,17 +252,6 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN0VPeU93VVp2eVRhNFJXUVBYYnRHbEtMSV92V3JpcEpvMzhyTmV0TG81TDBsWFd0OE4yT0VhZ2RuU2t0NzltOUVEcEFSdjdzOFM5d2F2T1ZWeWJmX0hMYU93RkxNRDRHTEhDLU43OUE2eUZMbHcxWGFveDdwWHdJS0lmd2xKNGNZNmtfM3VnbzdWU0tjV3NEQkpwNlpHWEpZZndxcHdaME5hdC1CVGRzRHlVb2NfYkJ3UmxR?oc=5",
       "summary": "Collaboration Seeks to Develop Prostate Cancer Companion Diagnostic for Local Lab Testing &nbsp;&nbsp; Clinical Lab Products",
       "date": "Fri, 16 Oct 2026 07:00:00 GMT",
-      "source": "Google News",
-      "lane": "CDx Development & Regulation",
-      "signal": "Cost / execution signal",
-      "impact": "May affect assay-development scope, testing volume, external lab/CRO spend or launch-readiness timing.",
-      "action": "Check CDx vendor plan, sample strategy, validation package and contingency budget."
-    },
-    {
-      "title": "CellCarta, Waters Partner on Companion Diagnostics Development - GenomeWeb",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZmdnR0ZtSFc3dk5ncjhNUnlTVmdMZHY3bkdJWmxGbmU2b1ZSczZfVVlyQkYtLXkxTm9mSWgza1J2QkhTZU8zXzVJc3UwS01KeEpSYXFESjUxdkZCMFB1MGFGU0FUeUdGM1BRekhTWmR2QkFGc0RFa2ZFZVpzSGN2NjR2OWRzS2F5d3A2alFZOFNQZw?oc=5",
-      "summary": "CellCarta, Waters Partner on Companion Diagnostics Development &nbsp;&nbsp; GenomeWeb",
-      "date": "Mon, 05 Oct 2026 07:00:00 GMT",
       "source": "Google News",
       "lane": "CDx Development & Regulation",
       "signal": "Cost / execution signal",
@@ -325,15 +303,37 @@
       "action": "Check CDx vendor plan, sample strategy, validation package and contingency budget."
     },
     {
-      "title": "Facing Sluggish Sales, NanoString Plugs CDx Business Despite Losing Merck Deal - GenomeWeb",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUEJCRGNnTl9oc3hweHU3QVU2ZE5KNVFUNjBFRTFTMVh1Z3RmclpqdGZLVlZZTEpjWVd6R0tWVVJnNmxWTUhFUW5LZjdUUl8tdnk3WDdCMVFBRWJzSDZuTVpxQ2pSejBHQ0ZYRjM5REF0UVhMYUVCSUdwaDNGVml6MFZQemRka1FTU3hObU42ellONlJsVTZ4eUdCZ2JiZ2NXRjJla0FkanNnVUtPYnhDeHU5Y25vREhCVFE?oc=5",
-      "summary": "Facing Sluggish Sales, NanoString Plugs CDx Business Despite Losing Merck Deal &nbsp;&nbsp; GenomeWeb",
-      "date": "Thu, 05 Nov 2026 21:52:53 GMT",
+      "title": "What turns an AI pathology tool into a companion diagnostic? - Drug Discovery News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZnpJVktPVFl6cmhFOEpwY1RYb0tfSURvZXJhSDY1cTFPTUY1b1Y4TFNCQTdodEsxekVSNnRtcjZpMzVVWF9UUVR5SUdrZktmNmUtVVVHbE1TekQzY3IxWVBIYnBINnlmbjE2cDdYR2FrLVdrSjJwR0ZWUlR1MVlGR1dIZWVXX1lnMVhqWnNUc3IwSkdKMnhuMEQtZHRRT1JO?oc=5",
+      "summary": "What turns an AI pathology tool into a companion diagnostic? &nbsp;&nbsp; Drug Discovery News",
+      "date": "Thu, 01 Oct 2026 07:00:00 GMT",
       "source": "Google News",
       "lane": "CDx Development & Regulation",
       "signal": "Cost / execution signal",
       "impact": "May affect assay-development scope, testing volume, external lab/CRO spend or launch-readiness timing.",
       "action": "Check CDx vendor plan, sample strategy, validation package and contingency budget."
+    },
+    {
+      "title": "FDA Approves MSI Companion Diagnostic for Pembrolizumab in MSI-H Tumors - Oncology Nursing News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcV93SlUyNXFlVTR4d21uVlJPTmFVcnhRd3JVQjVWS2ctcjlKYlo4R0NWd183YzVNcUxYLTdRYmxVcHB3enJQTW9Dc1ozRjlXSTZPeVZTWHVvRmZBVUZCVjRMVTdxWHE3YnVva01FUlhBQVZrUUJrUFJYbXFYSFlnTnBHTVppcWN6NzlTU2FSQW51a05JM090cGZaUXZOc25oeG9OR0pYdjZnb2c?oc=5",
+      "summary": "FDA Approves MSI Companion Diagnostic for Pembrolizumab in MSI-H Tumors &nbsp;&nbsp; Oncology Nursing News",
+      "date": "Thu, 12 Nov 2026 08:00:00 GMT",
+      "source": "Google News",
+      "lane": "CDx Development & Regulation",
+      "signal": "Regulatory change",
+      "impact": "May change CDx evidence, timing, vendor scope or co-development requirements.",
+      "action": "Check whether biomarker strategy, assay validation, bridging or filing assumptions need to move earlier."
+    },
+    {
+      "title": "FDA Approves Promega OncoMate® MSI Dx Analysis System as Companion Diagnostic for KEYTRUDA® in MSI-High Solid Tumors - BioSpace",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObE4zV1gxd2c4UmNIZnBuMVdwZGYwcFFyZWc1dHRMaU9LUFpuLUFhOWRiT3lGTmdHdnN2SDRzQkVfc1NwcFB1clNseG9OUFpFN1BYeDhTUkloMmNFWkN4aDBOSzh1QVhDVG1wa2N2LWZJS2ZyQ29QRFJHSU4tY05FOVdkX1lzQjJCLUJIclZGMXBUaXZhX2RyeEFYVG1Ra3ZXZ21LSHA3SExDREljQzVIRHJ6Q3pTakxFd0l3aGx2SE5LRUM2SDNlUmI4a1dRd1VIM1d3S3RUTElFcW1RZmhvUGZDbDV4bXc5emc?oc=5",
+      "summary": "FDA Approves Promega OncoMate® MSI Dx Analysis System as Companion Diagnostic for KEYTRUDA® in MSI-High Solid Tumors &nbsp;&nbsp; BioSpace",
+      "date": "Tue, 10 Nov 2026 17:03:27 GMT",
+      "source": "Google News",
+      "lane": "CDx Development & Regulation",
+      "signal": "Regulatory change",
+      "impact": "May change CDx evidence, timing, vendor scope or co-development requirements.",
+      "action": "Check whether biomarker strategy, assay validation, bridging or filing assumptions need to move earlier."
     }
   ]
 }
