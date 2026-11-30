@@ -1,6 +1,12 @@
 {
   "editions": [
     {
+      "week": "2026-W49",
+      "file": "2026-W49.json",
+      "updated_at": "2026-11-23 07:41 UTC",
+      "count": 6
+    },
+    {
       "week": "2026-W48",
       "file": "2026-W48.json",
       "updated_at": "2026-11-16 06:32 UTC",

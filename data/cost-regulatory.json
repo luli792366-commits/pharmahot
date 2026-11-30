@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-23 07:41 UTC",
+  "updated_at": "2026-11-30 08:26 UTC",
   "tox_nhp": [
     {
       "title": "FDA: Monoclonal Antibodies — Streamlined Nonclinical Safety Studies",
@@ -46,9 +46,9 @@
       "action": "Refresh tox budget, animal assumptions and CRO slot timing; secure capacity earlier if exposure is material."
     },
     {
-      "title": "China needs monkeys: lab animal shortage could hinder biotech growth - South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbGZtSndJTHVVRDIxTElsY1VMYXpJeGRwYkp4U0EtNmZyOVRTdTVaaWtSeUEtOGpnbi1jRGJqT2RMa1dmMzdOSmRDRHJSZ3ZSejJVSnBuQmZnSDZrWDB0SjFTZlJjaEx3YjdQUmpBbDR5aGFiSlZzcVdpM09Id1ZqWWRLYVhPamUxcjA4bUFCcHZjMklJVFE4QkVKeE81SDI1ZUZaS29adlFEaHJmUHREN2V1WDV6Rm1CNDN4VDdhMW8?oc=5",
-      "summary": "China needs monkeys: lab animal shortage could hinder biotech growth &nbsp;&nbsp; South China Morning Post",
+      "title": "China needs monkeys: lab animal shortage could hinder biotech growth - Bangkok Post",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZWNORTFGZ2M5djhLQnZQQS1CWkk5NW1xRlFFaDRRdGExeWIweUFsNTcxVm9IaTdic21XcFFjVzMwNXJUb1NVVWkyaTVOTU1KNHhwU2hwLU1VS2xwM2ZBQlM4eE5wcUxWNV9TakhidEdoM0hZUkdxeVowUmlfYkRySlh5QmVzMnZZMkk2emV6Nmw4ZTBtc3pna0Y3WTlld2M4OE8tYnpndUZhMDdsd3c?oc=5",
+      "summary": "China needs monkeys: lab animal shortage could hinder biotech growth &nbsp;&nbsp; Bangkok Post",
       "date": "Wed, 09 Sep 2026 07:00:00 GMT",
       "source": "Google News",
       "lane": "Tox / NHP Cost & Capacity",
@@ -103,10 +103,10 @@
       "action": "Check CDx vendor plan, sample strategy, validation package and contingency budget."
     },
     {
-      "title": "CellCarta, Imagene AI Expand AI CDx Collaboration | Voice of Healthcare - Voice of Healthcare",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN0tZRUd1dHRFQ0xPcHhFQUNHeGRoTTR4bW1QYVpIb2FyNU9LajBCZFRrTl9PVS1ZQVIyVENnYlNOMWVlZ0JJWWhaYVAwM1lYWFVsUk5TaVd3TDE4M3ZGV2NfUlRqNWZMVmhYZWRFTy1UQm5pV01PNGhqamtkb1RWZHN6WEVyWUtNeG83Y05WdU1yeTFwNXF1NHhja3pUZ20yU21FRVJqUm9WTzBTTUF1TkpNZHN0NC1rWHg2MkRRNG1KUQ?oc=5",
-      "summary": "CellCarta, Imagene AI Expand AI CDx Collaboration | Voice of Healthcare &nbsp;&nbsp; Voice of Healthcare",
-      "date": "Mon, 05 Oct 2026 07:00:00 GMT",
+      "title": "U.S. Food and Drug Administration Approves FoundationOne®Liquid CDx as the First Companion Diagnostic in the U.S. for WILSERDLY (giredestrant) in Combination with Everolimus for ER-Positive, HER2-Negative, ESR1-Mutated Advanced Breast Cancer - BioSpace",
+      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQNnN4Q1d5X3pRTWFhRC1XSmJDR0laZlJWRW43OVdWdjVGblFFa3h5c2pXcHBFLWVmUGJ4NHVabjRWQTNia2ljTWl5TG53Ulo0SFBOZzgwSjlYdjdZcFpIaWR1LURFcmhRVlc2S0QtVlFqdW5GLTNncjRtQ0wyaXJubTlnYXdiOWNLYmhXZmE0N1NWTVN6cEVyNDVaOW1QM0pOdXFheWtCQncteFcyQk5XQlJ4VVhGeE1mUGh5WnVCY29hZkdIMmJOQ1FwVkpiUmo3Mko0dTN3NnQ2emFuZ2EwbFZpeDFfakl4SC1nUzl4aGluVzN4Mkc3WFd0S1pRYmhRNFhlLVh4c01LUjFKb0JyZ2F1bWU1UTd5RkNtVzBoc2ctamMtVHZxNk9vb0c1dTBqMEpSOXI0M1FRaHZKUUNYb0h0X2lLX2VrZk8zZ05oRFpjT0dndWRSbnhYZWg5RkFUU08tanZFYmxXZVBiZkgwNkZFb0x3cVFQd1NCM21haUxjcjFPZXEwQ1dEdw?oc=5",
+      "summary": "U.S. Food and Drug Administration Approves FoundationOne®Liquid CDx as the First Companion Diagnostic in the U.S. for WILSERDLY (giredestrant) in Combination with Everolimus for ER-Positive, HER2-Negative, ESR1-Mutated Advanced Breast Cancer &nbsp;&nbsp; BioSpace",
+      "date": "Mon, 16 Nov 2026 08:00:00 GMT",
       "source": "Google News",
       "lane": "CDx Development & Regulation",
       "signal": "Cost / execution signal",
@@ -125,21 +125,10 @@
       "action": "Check CDx vendor plan, sample strategy, validation package and contingency budget."
     },
     {
-      "title": "Mission Bio Showcases Tapestri Across Drug Discovery and Clinical Development at World CDx Summit - Business Wire",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObTVPbTZJa0dSbU4wQ1FUOExBeS1ZUFVIc0tHWG01SWxXNU00cERDRjdYdkpzY2Uweko1bnA0RVhuQ3JIN3hFX0lWQ19nUVU5M1JkTUZJLUo0UXR1WFdUTmNXbFdzd21KQXViLW4wMmFTQUtTRno3WnVMUnVEUUZpVDdaSHdzRTRlSWJSNl96Nm01bG5hX0hpN0NJQm5xSk9yUWZDZnU1dDV3MXlOblBfX0hoQS1jZVBqc05vYWQxcXlpMFVaTElNN19IdGpkUFAtUWtYRW1QNEx0bkY0M0VNMVAza1pNNnNzQXc?oc=5",
-      "summary": "Mission Bio Showcases Tapestri Across Drug Discovery and Clinical Development at World CDx Summit &nbsp;&nbsp; Business Wire",
+      "title": "Mission Bio Showcases Tapestri Across Drug Discovery and Clinical Development at World CDx Summit - CRISPR Medicine News",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUVBnbHlSS2xZMy1QckNVb0NjYmtaeDRUazE2MUNWUEpRNDQzREdTUEl4OHF3NzFpajRLRUIxYXB0bFkwSFhuTEItNm9MU1lpTDd0Sm9NQTVvV3VHbkJYNEVJQzJCMTR3Sk41VkR4UmNRZzNCUy15R2xCU0VIMEktbl8wQUo4Ni1oVnRXYnJBQWZiZUx6bXR5ODljWUY4cjFDczZQQWtBR3VGcUJuWGhlOGxJOUJsUjB5S2J6NjVwRDd0ajcwNWFrYUwyWjdtWlJ0NXFEenZZeVBRY25EdHR3bV9yTm1WZnQtQnpycQ?oc=5",
+      "summary": "Mission Bio Showcases Tapestri Across Drug Discovery and Clinical Development at World CDx Summit &nbsp;&nbsp; CRISPR Medicine News",
       "date": "Mon, 28 Sep 2026 07:00:00 GMT",
-      "source": "Google News",
-      "lane": "CDx Development & Regulation",
-      "signal": "Cost / execution signal",
-      "impact": "May affect assay-development scope, testing volume, external lab/CRO spend or launch-readiness timing.",
-      "action": "Check CDx vendor plan, sample strategy, validation package and contingency budget."
-    },
-    {
-      "title": "What turns an AI pathology tool into a companion diagnostic? - Drug Discovery News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZnpJVktPVFl6cmhFOEpwY1RYb0tfSURvZXJhSDY1cTFPTUY1b1Y4TFNCQTdodEsxekVSNnRtcjZpMzVVWF9UUVR5SUdrZktmNmUtVVVHbE1TekQzY3IxWVBIYnBINnlmbjE2cDdYR2FrLVdrSjJwR0ZWUlR1MVlGR1dIZWVXX1lnMVhqWnNUc3IwSkdKMnhuMEQtZHRRT1JO?oc=5",
-      "summary": "What turns an AI pathology tool into a companion diagnostic? &nbsp;&nbsp; Drug Discovery News",
-      "date": "Thu, 01 Oct 2026 07:00:00 GMT",
       "source": "Google News",
       "lane": "CDx Development & Regulation",
       "signal": "Cost / execution signal",
@@ -158,10 +147,21 @@
       "action": "Check whether biomarker strategy, assay validation, bridging or filing assumptions need to move earlier."
     },
     {
-      "title": "FDA Approves Promega OncoMate® MSI Dx Analysis System as Companion Diagnostic for KEYTRUDA® in MSI-High Solid Tumors - BioSpace",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObE4zV1gxd2c4UmNIZnBuMVdwZGYwcFFyZWc1dHRMaU9LUFpuLUFhOWRiT3lGTmdHdnN2SDRzQkVfc1NwcFB1clNseG9OUFpFN1BYeDhTUkloMmNFWkN4aDBOSzh1QVhDVG1wa2N2LWZJS2ZyQ29QRFJHSU4tY05FOVdkX1lzQjJCLUJIclZGMXBUaXZhX2RyeEFYVG1Ra3ZXZ21LSHA3SExDREljQzVIRHJ6Q3pTakxFd0l3aGx2SE5LRUM2SDNlUmI4a1dRd1VIM1d3S3RUTElFcW1RZmhvUGZDbDV4bXc5emc?oc=5",
-      "summary": "FDA Approves Promega OncoMate® MSI Dx Analysis System as Companion Diagnostic for KEYTRUDA® in MSI-High Solid Tumors &nbsp;&nbsp; BioSpace",
-      "date": "Tue, 10 Nov 2026 17:03:27 GMT",
+      "title": "FDA approves Promega OncoMate MSI Dx as companion diagnostic for KEYTRUDA in MSI-High solid tumours - Dealroom",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeHVhMHd6M2dBNDAwcmJPUi03ODFTb1VKMlNPc3hLdThFbVozWS1WNGl4MWVkZFF6N1BvdEJ2STR6YlFNSEl5RFlQdUlRUGJCajFzNTFxd0hXeUV6a1F3RXJXM3JPa3pqLWdOTjhCcTAzX2FyZ25FTVdSLUdIcTBlV0xjc2M4ZzBtSHY2bDFfZW1JZzVwNDlsNmQ3WGZfLUJhTjFZdFVWcUM0NVRFSVFMREsxbV9PSFRSWFV5NlpnYkg2cWUxdEQ5ajlNdjU5dw?oc=5",
+      "summary": "FDA approves Promega OncoMate MSI Dx as companion diagnostic for KEYTRUDA in MSI-High solid tumours &nbsp;&nbsp; Dealroom",
+      "date": "Thu, 12 Nov 2026 16:33:12 GMT",
+      "source": "Google News",
+      "lane": "CDx Development & Regulation",
+      "signal": "Regulatory change",
+      "impact": "May change CDx evidence, timing, vendor scope or co-development requirements.",
+      "action": "Check whether biomarker strategy, assay validation, bridging or filing assumptions need to move earlier."
+    },
+    {
+      "title": "FDA Approves Companion Diagnostic for Pembrolizumab in MSI-H Solid Tumors - OncLive",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcVFuYXVfYnc1aTNEQ1UyTEROU0lvOC1UWEtzUktnVThRdlFGcko2ZC05ZnJidkd0RURyb05hQXVwMzh1ZDVibWxCR1B5RG1Td2VkOHV1S3A5UHlGbUFsdHFYN3ZQNjQ1QUpReGtUSllKY1dubFVXSlRMc1lRLXRWNXo3bjZualJVYWtzSFk0bFdIRnpLMk5nSnZFU1E0UVFjczFfag?oc=5",
+      "summary": "FDA Approves Companion Diagnostic for Pembrolizumab in MSI-H Solid Tumors &nbsp;&nbsp; OncLive",
+      "date": "Tue, 10 Nov 2026 08:00:00 GMT",
       "source": "Google News",
       "lane": "CDx Development & Regulation",
       "signal": "Regulatory change",
@@ -215,9 +215,9 @@
       "action": "Refresh tox budget, animal assumptions and CRO slot timing; secure capacity earlier if exposure is material."
     },
     {
-      "title": "China needs monkeys: lab animal shortage could hinder biotech growth - South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbGZtSndJTHVVRDIxTElsY1VMYXpJeGRwYkp4U0EtNmZyOVRTdTVaaWtSeUEtOGpnbi1jRGJqT2RMa1dmMzdOSmRDRHJSZ3ZSejJVSnBuQmZnSDZrWDB0SjFTZlJjaEx3YjdQUmpBbDR5aGFiSlZzcVdpM09Id1ZqWWRLYVhPamUxcjA4bUFCcHZjMklJVFE4QkVKeE81SDI1ZUZaS29adlFEaHJmUHREN2V1WDV6Rm1CNDN4VDdhMW8?oc=5",
-      "summary": "China needs monkeys: lab animal shortage could hinder biotech growth &nbsp;&nbsp; South China Morning Post",
+      "title": "China needs monkeys: lab animal shortage could hinder biotech growth - Bangkok Post",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZWNORTFGZ2M5djhLQnZQQS1CWkk5NW1xRlFFaDRRdGExeWIweUFsNTcxVm9IaTdic21XcFFjVzMwNXJUb1NVVWkyaTVOTU1KNHhwU2hwLU1VS2xwM2ZBQlM4eE5wcUxWNV9TakhidEdoM0hZUkdxeVowUmlfYkRySlh5QmVzMnZZMkk2emV6Nmw4ZTBtc3pna0Y3WTlld2M4OE8tYnpndUZhMDdsd3c?oc=5",
+      "summary": "China needs monkeys: lab animal shortage could hinder biotech growth &nbsp;&nbsp; Bangkok Post",
       "date": "Wed, 09 Sep 2026 07:00:00 GMT",
       "source": "Google News",
       "lane": "Tox / NHP Cost & Capacity",
@@ -270,10 +270,10 @@
       "action": "Check CDx vendor plan, sample strategy, validation package and contingency budget."
     },
     {
-      "title": "CellCarta, Imagene AI Expand AI CDx Collaboration | Voice of Healthcare - Voice of Healthcare",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN0tZRUd1dHRFQ0xPcHhFQUNHeGRoTTR4bW1QYVpIb2FyNU9LajBCZFRrTl9PVS1ZQVIyVENnYlNOMWVlZ0JJWWhaYVAwM1lYWFVsUk5TaVd3TDE4M3ZGV2NfUlRqNWZMVmhYZWRFTy1UQm5pV01PNGhqamtkb1RWZHN6WEVyWUtNeG83Y05WdU1yeTFwNXF1NHhja3pUZ20yU21FRVJqUm9WTzBTTUF1TkpNZHN0NC1rWHg2MkRRNG1KUQ?oc=5",
-      "summary": "CellCarta, Imagene AI Expand AI CDx Collaboration | Voice of Healthcare &nbsp;&nbsp; Voice of Healthcare",
-      "date": "Mon, 05 Oct 2026 07:00:00 GMT",
+      "title": "U.S. Food and Drug Administration Approves FoundationOne®Liquid CDx as the First Companion Diagnostic in the U.S. for WILSERDLY (giredestrant) in Combination with Everolimus for ER-Positive, HER2-Negative, ESR1-Mutated Advanced Breast Cancer - BioSpace",
+      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQNnN4Q1d5X3pRTWFhRC1XSmJDR0laZlJWRW43OVdWdjVGblFFa3h5c2pXcHBFLWVmUGJ4NHVabjRWQTNia2ljTWl5TG53Ulo0SFBOZzgwSjlYdjdZcFpIaWR1LURFcmhRVlc2S0QtVlFqdW5GLTNncjRtQ0wyaXJubTlnYXdiOWNLYmhXZmE0N1NWTVN6cEVyNDVaOW1QM0pOdXFheWtCQncteFcyQk5XQlJ4VVhGeE1mUGh5WnVCY29hZkdIMmJOQ1FwVkpiUmo3Mko0dTN3NnQ2emFuZ2EwbFZpeDFfakl4SC1nUzl4aGluVzN4Mkc3WFd0S1pRYmhRNFhlLVh4c01LUjFKb0JyZ2F1bWU1UTd5RkNtVzBoc2ctamMtVHZxNk9vb0c1dTBqMEpSOXI0M1FRaHZKUUNYb0h0X2lLX2VrZk8zZ05oRFpjT0dndWRSbnhYZWg5RkFUU08tanZFYmxXZVBiZkgwNkZFb0x3cVFQd1NCM21haUxjcjFPZXEwQ1dEdw?oc=5",
+      "summary": "U.S. Food and Drug Administration Approves FoundationOne®Liquid CDx as the First Companion Diagnostic in the U.S. for WILSERDLY (giredestrant) in Combination with Everolimus for ER-Positive, HER2-Negative, ESR1-Mutated Advanced Breast Cancer &nbsp;&nbsp; BioSpace",
+      "date": "Mon, 16 Nov 2026 08:00:00 GMT",
       "source": "Google News",
       "lane": "CDx Development & Regulation",
       "signal": "Cost / execution signal",
@@ -292,21 +292,10 @@
       "action": "Check CDx vendor plan, sample strategy, validation package and contingency budget."
     },
     {
-      "title": "Mission Bio Showcases Tapestri Across Drug Discovery and Clinical Development at World CDx Summit - Business Wire",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObTVPbTZJa0dSbU4wQ1FUOExBeS1ZUFVIc0tHWG01SWxXNU00cERDRjdYdkpzY2Uweko1bnA0RVhuQ3JIN3hFX0lWQ19nUVU5M1JkTUZJLUo0UXR1WFdUTmNXbFdzd21KQXViLW4wMmFTQUtTRno3WnVMUnVEUUZpVDdaSHdzRTRlSWJSNl96Nm01bG5hX0hpN0NJQm5xSk9yUWZDZnU1dDV3MXlOblBfX0hoQS1jZVBqc05vYWQxcXlpMFVaTElNN19IdGpkUFAtUWtYRW1QNEx0bkY0M0VNMVAza1pNNnNzQXc?oc=5",
-      "summary": "Mission Bio Showcases Tapestri Across Drug Discovery and Clinical Development at World CDx Summit &nbsp;&nbsp; Business Wire",
+      "title": "Mission Bio Showcases Tapestri Across Drug Discovery and Clinical Development at World CDx Summit - CRISPR Medicine News",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUVBnbHlSS2xZMy1QckNVb0NjYmtaeDRUazE2MUNWUEpRNDQzREdTUEl4OHF3NzFpajRLRUIxYXB0bFkwSFhuTEItNm9MU1lpTDd0Sm9NQTVvV3VHbkJYNEVJQzJCMTR3Sk41VkR4UmNRZzNCUy15R2xCU0VIMEktbl8wQUo4Ni1oVnRXYnJBQWZiZUx6bXR5ODljWUY4cjFDczZQQWtBR3VGcUJuWGhlOGxJOUJsUjB5S2J6NjVwRDd0ajcwNWFrYUwyWjdtWlJ0NXFEenZZeVBRY25EdHR3bV9yTm1WZnQtQnpycQ?oc=5",
+      "summary": "Mission Bio Showcases Tapestri Across Drug Discovery and Clinical Development at World CDx Summit &nbsp;&nbsp; CRISPR Medicine News",
       "date": "Mon, 28 Sep 2026 07:00:00 GMT",
-      "source": "Google News",
-      "lane": "CDx Development & Regulation",
-      "signal": "Cost / execution signal",
-      "impact": "May affect assay-development scope, testing volume, external lab/CRO spend or launch-readiness timing.",
-      "action": "Check CDx vendor plan, sample strategy, validation package and contingency budget."
-    },
-    {
-      "title": "What turns an AI pathology tool into a companion diagnostic? - Drug Discovery News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZnpJVktPVFl6cmhFOEpwY1RYb0tfSURvZXJhSDY1cTFPTUY1b1Y4TFNCQTdodEsxekVSNnRtcjZpMzVVWF9UUVR5SUdrZktmNmUtVVVHbE1TekQzY3IxWVBIYnBINnlmbjE2cDdYR2FrLVdrSjJwR0ZWUlR1MVlGR1dIZWVXX1lnMVhqWnNUc3IwSkdKMnhuMEQtZHRRT1JO?oc=5",
-      "summary": "What turns an AI pathology tool into a companion diagnostic? &nbsp;&nbsp; Drug Discovery News",
-      "date": "Thu, 01 Oct 2026 07:00:00 GMT",
       "source": "Google News",
       "lane": "CDx Development & Regulation",
       "signal": "Cost / execution signal",
@@ -325,10 +314,21 @@
       "action": "Check whether biomarker strategy, assay validation, bridging or filing assumptions need to move earlier."
     },
     {
-      "title": "FDA Approves Promega OncoMate® MSI Dx Analysis System as Companion Diagnostic for KEYTRUDA® in MSI-High Solid Tumors - BioSpace",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObE4zV1gxd2c4UmNIZnBuMVdwZGYwcFFyZWc1dHRMaU9LUFpuLUFhOWRiT3lGTmdHdnN2SDRzQkVfc1NwcFB1clNseG9OUFpFN1BYeDhTUkloMmNFWkN4aDBOSzh1QVhDVG1wa2N2LWZJS2ZyQ29QRFJHSU4tY05FOVdkX1lzQjJCLUJIclZGMXBUaXZhX2RyeEFYVG1Ra3ZXZ21LSHA3SExDREljQzVIRHJ6Q3pTakxFd0l3aGx2SE5LRUM2SDNlUmI4a1dRd1VIM1d3S3RUTElFcW1RZmhvUGZDbDV4bXc5emc?oc=5",
-      "summary": "FDA Approves Promega OncoMate® MSI Dx Analysis System as Companion Diagnostic for KEYTRUDA® in MSI-High Solid Tumors &nbsp;&nbsp; BioSpace",
-      "date": "Tue, 10 Nov 2026 17:03:27 GMT",
+      "title": "FDA approves Promega OncoMate MSI Dx as companion diagnostic for KEYTRUDA in MSI-High solid tumours - Dealroom",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeHVhMHd6M2dBNDAwcmJPUi03ODFTb1VKMlNPc3hLdThFbVozWS1WNGl4MWVkZFF6N1BvdEJ2STR6YlFNSEl5RFlQdUlRUGJCajFzNTFxd0hXeUV6a1F3RXJXM3JPa3pqLWdOTjhCcTAzX2FyZ25FTVdSLUdIcTBlV0xjc2M4ZzBtSHY2bDFfZW1JZzVwNDlsNmQ3WGZfLUJhTjFZdFVWcUM0NVRFSVFMREsxbV9PSFRSWFV5NlpnYkg2cWUxdEQ5ajlNdjU5dw?oc=5",
+      "summary": "FDA approves Promega OncoMate MSI Dx as companion diagnostic for KEYTRUDA in MSI-High solid tumours &nbsp;&nbsp; Dealroom",
+      "date": "Thu, 12 Nov 2026 16:33:12 GMT",
+      "source": "Google News",
+      "lane": "CDx Development & Regulation",
+      "signal": "Regulatory change",
+      "impact": "May change CDx evidence, timing, vendor scope or co-development requirements.",
+      "action": "Check whether biomarker strategy, assay validation, bridging or filing assumptions need to move earlier."
+    },
+    {
+      "title": "FDA Approves Companion Diagnostic for Pembrolizumab in MSI-H Solid Tumors - OncLive",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcVFuYXVfYnc1aTNEQ1UyTEROU0lvOC1UWEtzUktnVThRdlFGcko2ZC05ZnJidkd0RURyb05hQXVwMzh1ZDVibWxCR1B5RG1Td2VkOHV1S3A5UHlGbUFsdHFYN3ZQNjQ1QUpReGtUSllKY1dubFVXSlRMc1lRLXRWNXo3bjZualJVYWtzSFk0bFdIRnpLMk5nSnZFU1E0UVFjczFfag?oc=5",
+      "summary": "FDA Approves Companion Diagnostic for Pembrolizumab in MSI-H Solid Tumors &nbsp;&nbsp; OncLive",
+      "date": "Tue, 10 Nov 2026 08:00:00 GMT",
       "source": "Google News",
       "lane": "CDx Development & Regulation",
       "signal": "Regulatory change",
