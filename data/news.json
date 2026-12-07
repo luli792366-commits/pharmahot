@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 08:26 UTC",
+  "updated_at": "2026-12-07 08:17 UTC",
   "items": [
     {
       "title": "Meeting highlights from the Pharmacovigilance Risk Assessment Committee (PRAC) 23-26 November 2026",
@@ -18,6 +18,24 @@
       "category": "Regulatory",
       "date": "Fri, 13 Nov 2026",
       "score": 90
+    },
+    {
+      "title": "EMA welcomes publication of new EU pharmaceutical legislation",
+      "url": "https://www.ema.europa.eu/en/news/ema-welcomes-publication-new-eu-pharmaceutical-legislation",
+      "summary": "EMA welcomes the publication of the new European Union (EU) pharmaceutical legislation (NPL), concluding the legislative process of what is the most significant reform of the…, Today marks the beginning of an exciting new chapter for medicines regulation in Europe. The legislation provides a more agile and patient-centred regulatory framework…, The legislati",
+      "source": "EMA",
+      "category": "Regulatory",
+      "date": "Fri, 04 Dec 2026",
+      "score": 85
+    },
+    {
+      "title": "EMA recommends first veterinary therapeutic vaccine for EU-wide authorisation",
+      "url": "https://www.ema.europa.eu/en/news/ema-recommends-first-veterinary-therapeutic-vaccine-eu-wide-authorisation",
+      "summary": "EMA’s Committee for Veterinary Medicinal Products (CVMP) has recommended granting a marketing authorisation in the EU for EovaxIL-5, a therapeutic vaccine intended to reduce…",
+      "source": "EMA",
+      "category": "Regulatory",
+      "date": "Fri, 04 Dec 2026",
+      "score": 85
     },
     {
       "title": "Executive Director speech at European media workshop on vaccines",
@@ -47,48 +65,75 @@
       "score": 85
     },
     {
-      "title": "Invivyd aims for Q1’27 submission after Pemgarda successor shows potential in phase 3",
-      "url": "https://www.fiercebiotech.com/biotech/invivyd-aims-q127-approval-submission-after-pemgarda-successor-shows-potential-phase-3",
-      "summary": "Invivyd is planning to submit an approval application for its follow-up to the FDA-authorized monoclonal antibody Pemgarda in the first quarter of 2027 after hailing “high, durable antiviral activity” in a phase 3 trial.",
+      "title": "FDA approves Boston Scientific’s coronary disease device",
+      "url": "https://www.fiercebiotech.com/medtech/fda-approves-boston-scientifics-coronary-disease-device",
+      "summary": "Boston Scientific has received FDA approval for the SEISMIQ 4CE Coronary Intravascular Lithotripsy (IVL) Catheter for patients with severely calcified coronary artery disease (CAD).",
       "source": "Fierce Biotech",
       "category": "Regulatory",
-      "date": "Nov 23, 2026 8:4",
+      "date": "Dec 4, 2026 8:12",
       "score": 78
     },
     {
-      "title": "Cogent secures 2nd-line approval in rare GI cancer, the first in 20 years",
-      "url": "https://www.fiercepharma.com/pharma/cogent-secures-2nd-line-approval-rare-stomach-cancer-first-20-years",
-      "summary": "Cogent Biosciences’ kinase inhibitor secured FDA approval as a second-line treatment for patients with advanced gastrointestinal stromal tumors who have previously received imatinib. It’s the first new second-line treatment option in two decades.",
-      "source": "Fierce Pharma",
+      "title": "Illumina nabs FDA green light for companion diagnostic to Eli Lilly's Retevmo",
+      "url": "https://www.fiercebiotech.com/medtech/illumina-nabs-fda-green-light-companion-diagnostic-eli-lillys-retevmo",
+      "summary": "Illumina has been handed an FDA approval for its TruSight Oncology Comprehensive technology as a companion diagnostic for Eli Lilly's cancer drug Retevmo.",
+      "source": "Fierce Biotech",
       "category": "Regulatory",
-      "date": "Nov 25, 2026 10:",
+      "date": "Dec 3, 2026 2:48",
       "score": 78
     },
     {
-      "title": "GSK eyes approval filings after asthma med Exdensur scores in rare vascular disease",
-      "url": "https://www.fiercepharma.com/pharma/gsk-eyes-approval-filings-after-asthma-med-exdensur-scores-rare-vascular-disease",
-      "summary": "Approaching one year since the medicine’s FDA approval, GSK is bolstering the case for its ultra-long-acting biologic Exdensur to help patients beyond its inaugural indication in severe asthma.",
-      "source": "Fierce Pharma",
+      "title": "Abbott gets FDA approval for next generation AFib Amulet 360 device",
+      "url": "https://www.fiercebiotech.com/medtech/abbott-gets-fda-approval-next-generation-afib-amulet-360-device",
+      "summary": "The FDA has approved Abbott’s Amulet 360 Left Atrial Appendage Occluder. The next-generation device designed to reduce the risk of stroke in patients with atrial fibrillation (AFib) not caused by a heart valve issue.",
+      "source": "Fierce Biotech",
       "category": "Regulatory",
-      "date": "Nov 25, 2026 7:0",
+      "date": "Dec 3, 2026 1:59",
       "score": 78
     },
     {
-      "title": "BridgeBio breaks ground in inherited muscle disorder as first of 3 hoped-for FDA approvals arrives",
-      "url": "https://www.fiercepharma.com/pharma/bridgebio-breaks-ground-inherited-muscle-disorder-1st-3-hoped-fda-approvals-comes-through",
-      "summary": "The first drug in BridgeBio’s hoped-for troika of new approvals has arrived, with the FDA on Monday giving the all-clear to ribitol, now christened Welgemda, as a targeted treatment for adults and kids with the rare genetic muscle disease limb-girdle muscular dystrophy type 2I/R9.",
+      "title": "Roche’s Gazyva expands autoimmune reach with FDA approval in systemic lupus",
+      "url": "https://www.fiercepharma.com/pharma/roche-gazyva-expands-autoimmune-reach-fda-approval-systemic-lupus",
+      "summary": "Building on its lupus nephritis label, Roche’s cancer-turned-autoimmune drug Gazyva has won FDA approval for systemic lupus erythematosus, the most common form of lupus.",
       "source": "Fierce Pharma",
       "category": "Regulatory",
-      "date": "Nov 23, 2026 4:5",
+      "date": "Dec 4, 2026 4:00",
       "score": 78
     },
     {
-      "title": "Mapping psychedelics’ commercial summit",
-      "url": "https://www.fiercepharma.com/pharma/mapping-psychedelics-commercial-summit",
-      "summary": "Several years after the FDA's high-profile rejection of Lykos Therapeutics’ MDMA candidate for post-traumatic stress disorder, a new wave of developers is nearing the regulatory finish line with experimental psychedelic treatments for mental health conditions. But regulatory approval is, in many ways, just the beginning of a complex journey to market for the",
+      "title": "Ono, Deciphera plot swift launch following 1st FDA approval for rare brain cancer",
+      "url": "https://www.fiercepharma.com/pharma/ono-deciphera-plot-swift-launch-following-1st-fda-approval-rare-brain-cancer",
+      "summary": "With subsidiary Deciphera ready to take the product to market in the U.S., Ono Pharmaceuticals has secured an FDA nod for its BTK inhibitor tirabrutinib in the rare brain cancer primary central nervous system lymphoma.",
       "source": "Fierce Pharma",
       "category": "Regulatory",
-      "date": "Nov 20, 2026 1:3",
+      "date": "Dec 3, 2026 5:16",
+      "score": 78
+    },
+    {
+      "title": "Incyte, after 1st povorcitinib nod in Europe, takes ph. 3 prurigo nodularis win to FDA",
+      "url": "https://www.fiercepharma.com/pharma/incyte-after-1st-povorcitinib-nod-europe-takes-ph-3-prurigo-nodularis-win-fda",
+      "summary": "With a recent world-first approval under its belt and an application at the FDA’s desk, Incyte’s oral JAK1 inhibitor povorcitinib is building out its bona fides in the intense itch-causing inflammatory disease prurigo nodularis.",
+      "source": "Fierce Pharma",
+      "category": "Regulatory",
+      "date": "Dec 3, 2026 10:5",
+      "score": 78
+    },
+    {
+      "title": "After Ozempic pill relaunch, Novo snags FDA nod for higher dose in diabetes",
+      "url": "https://www.fiercepharma.com/pharma/after-ozempic-pill-relaunch-novo-snags-fda-nod-higher-dose-diabetes",
+      "summary": "Looking to furnish type 2 diabetes patients with a wider arsenal of treatment options, Novo has scored an approval for a higher-dose version of its recently relaunched Ozempic pill.",
+      "source": "Fierce Pharma",
+      "category": "Regulatory",
+      "date": "Dec 3, 2026 9:54",
+      "score": 78
+    },
+    {
+      "title": "FDA hits pair of API makers with warning letters, citing quality control violations",
+      "url": "https://www.fiercepharma.com/manufacturing/fda-hits-pair-api-makers-warning-letters-citing-quality-control-violations",
+      "summary": "The FDA handed separate warning letters to a pair of API makers after site reviews turned up quality control lapses, which the regulator warned could lead to product contamination or potency problems.",
+      "source": "Fierce Pharma",
+      "category": "Regulatory",
+      "date": "Dec 2, 2026 9:19",
       "score": 78
     },
     {
@@ -101,264 +146,219 @@
       "score": 77
     },
     {
-      "title": "Finnish biotech delivers durable symptom relief in phase 2 birch pollen allergy trial",
-      "url": "https://www.fiercebiotech.com/biotech/desentum-delivers-durable-symptom-relief-phase-2-birch-pollen-allergy-trial",
-      "summary": "A phase 2 trial of Desentum’s birch pollen allergen immunotherapy has hit its primary endpoint, teeing up further study of a short-course medication that could provide a persistent effect.",
+      "title": "Biogen cushions twin phase 3 systemic lupus failures with cutaneous win",
+      "url": "https://www.fiercebiotech.com/biotech/biogen-cushions-twin-phase-3-systemic-lupus-failures-cutaneous-win",
+      "summary": "Biogen’s litifilimab has flunked a pair of phase 3 systemic lupus erythematosus trials. But a positive, earlier-than-expected readout from a pivotal study in another indication softened the blow.",
       "source": "Fierce Biotech",
       "category": "Clinical",
-      "date": "Nov 25, 2026 8:2",
+      "date": "Dec 3, 2026 8:04",
       "score": 73
     },
     {
-      "title": "Thermo Fisher Scientific nabs FDA expanded use clearance for EXENT analyser system",
-      "url": "https://www.fiercebiotech.com/medtech/thermo-fisher-scientific-nabs-fda-expanded-use-clearance-exent-analyser-system",
-      "summary": "Thermo Fisher Scientific announced FDA clearance for expanded intended use of its EXENT Analyser with the EXENT GAM Assay.",
-      "source": "Fierce Biotech",
+      "title": "AbbVie, Genmab pause FDA filing for Epkinly combo in first-line DLBCL, seeking to confirm phase 3 win",
+      "url": "https://www.fiercepharma.com/pharma/abbvie-genmab-pump-brakes-epkinly-combo-first-line-dlbcl-seeking-confirm-ph-3-win",
+      "summary": "Despite positive signals from a highly anticipated phase 3 this fall, AbbVie and Genmab have decided to take a wait-and-see approach as they assess whether to advance their bispecific T-cell engager Epkinly alongside the immunotherapy quintet R-CHOP in first-line diffuse large B-cell lymphoma.",
+      "source": "Fierce Pharma",
       "category": "Regulatory",
-      "date": "Nov 25, 2026 2:0",
+      "date": "Dec 4, 2026 5:14",
       "score": 73
     },
     {
-      "title": "ARM CEO reflects on ‘wild 12 months’ pushing back on FDA’s shifting gene therapy stance",
-      "url": "https://www.fiercebiotech.com/biotech/arm-ceo-reflects-wild-12-months-navigating-fdas-shifting-gene-therapy-stance",
-      "summary": "When Fierce first met up with Tim Hunt back in November 2025, the CEO of the Alliance for Regenerative Medicine (ARM)—which represents over 400 members, including biotechs—was optimistic that cell and gene therapies were high on the government’s agenda.",
-      "source": "Fierce Biotech",
-      "category": "Regulatory",
-      "date": "Nov 24, 2026 2:3",
-      "score": 73
-    },
-    {
-      "title": "FDA signs off on Siemens Healthineers next gen multiple sclerosis blood test",
-      "url": "https://www.fiercebiotech.com/medtech/fda-signs-siemens-healthineers-next-gen-multiple-sclerosis-blood-test",
-      "summary": "The FDA has given de novo marketing authorization for Siemens Healthineers’ Atellica IM Neurofilament Light Chain (NfL) assay.",
-      "source": "Fierce Biotech",
-      "category": "Regulatory",
-      "date": "Nov 24, 2026 5:3",
-      "score": 73
-    },
-    {
-      "title": "House panel pushes to reverse 'hollowing out' of US biotech amid China's rise",
-      "url": "https://www.fiercebiotech.com/biotech/select-committee-china-makes-final-push-us-biotech-vs-china",
-      "summary": "The U.S. House Select Committee on China has published a report detailing policy recommendations to “reverse the hollowing out of the U.S. drug innovation industry.”",
-      "source": "Fierce Biotech",
-      "category": "Regulatory",
-      "date": "Nov 23, 2026 2:4",
-      "score": 73
-    },
-    {
-      "title": "Kymera’s oral eczema drug impresses analysts with Dupixent-like phase 2 efficacy",
-      "url": "https://www.fiercebiotech.com/biotech/kymeras-oral-eczema-drug-impresses-analysts-dupixent-phase-2-efficacy",
-      "summary": "Kymera Therapeutics’ phase 2b eczema clinical trial has hit its primary endpoint and exceeded analyst expectations, teeing up further development of an oral drug candidate that could challenge Dupixent in a range of indications.",
-      "source": "Fierce Biotech",
-      "category": "Clinical",
-      "date": "Nov 23, 2026 9:0",
-      "score": 73
-    },
-    {
-      "title": "Arcus halts phase 3 pancreatic cancer study of CD73 inhibitor that looked destined to fail",
-      "url": "https://www.fiercebiotech.com/biotech/arcus-halts-phase-3-study-cd73-inhibitor-looked-destined-fail",
-      "summary": "Arcus Biosciences has abandoned a phase 3 trial of quemliclustat after the small-molecule CD73 inhibitor looked unlikely to improve survival for pancreatic cancer.",
-      "source": "Fierce Biotech",
-      "category": "Clinical",
-      "date": "Nov 23, 2026 9:4",
-      "score": 73
-    },
-    {
-      "title": "Capricor weathers second DMD cell therapy snub as FDA alleges 'serious' data integrity concerns",
-      "url": "https://www.fiercebiotech.com/biotech/capricor-weathers-second-dmd-cell-therapy-snub-fda-alleges-serious-data-integrity-concerns",
-      "summary": "Contrasting with the blunt release of the complete response letter that heralded the initial rejection of deramiocel last summer, the FDA appeared mindful of the optics Friday as it sought to explain why it turned down Capricor Therapeutics’ Duchenne muscular dystrophy cell therapy for a second time.",
-      "source": "Fierce Biotech",
-      "category": "Regulatory",
-      "date": "Nov 22, 2026 10:",
-      "score": 73
-    },
-    {
-      "title": "Merck’s TROP2 ADC extends survival in pivotal gastroesophageal cancer trial",
-      "url": "https://www.fiercebiotech.com/biotech/mercks-trop2-adc-extends-survival-pivotal-gastroesophageal-cancer-trial",
-      "summary": "Merck &amp; Co.’s sacituzumab tirumotecan has improved overall survival in a phase 3 cancer trial, delivering a second pivotal global victory for the TROP2-directed antibody-drug conjugate.",
-      "source": "Fierce Biotech",
-      "category": "Clinical",
-      "date": "Nov 20, 2026 7:5",
-      "score": 73
-    },
-    {
-      "title": "Bristol Myers' Sotyktu posts a hit and a miss in pair of ph. 3 lupus trials",
-      "url": "https://www.fiercepharma.com/pharma/bristol-myers-sotyktu-posts-hit-and-miss-pair-ph-3-lupus-trials",
-      "summary": "Results came across both good and less-so in topline readouts from two phase 3 Sotyktu trials in systemic lupus erythematosus Wednesday, with Bristol Myers Squibb offering a mixed outlook on its TYK2 inhibitor’s expansion prospects heading into the Thanksgiving holiday.",
+      "title": "Fierce Pharma Asia—Ivonescimab’s landmark win; Bayer’s $3.3B Hansoh ADC deal; Ono’s Alzheimer’s flop",
+      "url": "https://www.fiercepharma.com/pharma/ivonescimab-landmark-win-bayer-33b-hansoh-adc-deal-ono-alzheimers-flop",
+      "summary": "The PD-1xVEGF class enjoyed a major boost. Bayer got a bispecific ADC from Hansoh for up to $3.3 billion. Ono Pharma is moving an Alzheimer's disease candidate into phase 3 testing despite a phase 2 setback. And more.",
       "source": "Fierce Pharma",
       "category": "Clinical",
-      "date": "Nov 25, 2026 10:",
+      "date": "Dec 3, 2026 7:48",
       "score": 73
     },
     {
-      "title": "Orca deploys undisclosed number of layoffs amid focus on Tregzi launch",
-      "url": "https://www.fiercepharma.com/pharma/orca-deploys-layoffs-prioritize-tregzi-launch",
-      "summary": "Orca Bio is making cuts to its workforce just months after launching its first FDA-approved therapy, Tregzi.",
+      "title": "J&J’s intravesical Balversa beats chemo in phase 3 bladder cancer trial",
+      "url": "https://www.fiercepharma.com/pharma/jjs-intravesical-balversa-beats-chemo-phase-3-bladder-cancer-trial",
+      "summary": "Johnson &amp; Johnson hopes some positive topline phase 3 results for an intravesical version of Balversa could fill an unmet need in certain patients with intermediate-risk non-muscle-invasive bladder cancer.",
+      "source": "Fierce Pharma",
+      "category": "Clinical",
+      "date": "Dec 3, 2026 2:42",
+      "score": 73
+    },
+    {
+      "title": "GSK launches phase 3 to get to the bottom of Shingrix's heart attack, stroke prevention potential",
+      "url": "https://www.fiercepharma.com/pharma/gsk-deploys-phase-3-test-shingrix-heart-attack-and-stroke-risk",
+      "summary": "GSK has launched a phase 3 trial to ascertain whether its shingles vaccine, Shingrix, can reduce the risk of heart attack and stroke.",
+      "source": "Fierce Pharma",
+      "category": "Clinical",
+      "date": "Dec 3, 2026 10:2",
+      "score": 73
+    },
+    {
+      "title": "Palantir deploys AI tools in 5-year tie-up with Italian drug ingredients maker FIS",
+      "url": "https://www.fiercepharma.com/pharma/palantir-deploys-ai-tools-5-year-tie-italian-drug-ingredients-maker-fis",
+      "summary": "Peter Thiel-chaired AI juggernaut Palantir Technologies is casting its gaze once more toward pharmaceuticals, striking up a new pact with an Italian drug ingredients maker with the promise of better anticipating demand, distributing capacity more effectively and minimizing waste in the production process.",
       "source": "Fierce Pharma",
       "category": "Regulatory",
-      "date": "Nov 24, 2026 1:2",
+      "date": "Dec 2, 2026 2:34",
       "score": 73
     },
     {
-      "title": "Rinvoq secures FDA nod in vitiligo, portending market showdown with Incyte",
-      "url": "https://www.fiercepharma.com/pharma/rinvoq-secures-fda-nod-vitiligo-ramping-competition-incyte",
-      "summary": "AbbVie's immunology blockbuster Rinvoq secured an FDA nod in nonsegmental vitiligo, making it the first oral therapy approved for the condition and the first new targeted treatment to contend with Incyte's established therapy Opzelura.",
+      "title": "Neurotech brings rare retinal disease into focus with first MacTel Awareness Day",
+      "url": "https://www.fiercepharma.com/marketing/neurotech-brings-rare-retinal-disease-focus-first-mactel-awareness-day",
+      "summary": "Fresh from being acquired by Alcon in a $550 million deal, Neurotech Pharmaceuticals has launched the first macular telangiectasia type 2 awareness day to drive disease education.",
       "source": "Fierce Pharma",
-      "category": "Regulatory",
-      "date": "Nov 24, 2026 7:4",
-      "score": 73
-    },
-    {
-      "title": "Marksans Pharma flagged for 6 observations in wake of FDA inspection",
-      "url": "https://www.fiercepharma.com/manufacturing/marksans-pharma-flagged-six-observations-wake-fda-inspection",
-      "summary": "Indian drugmaker Marksans Pharma was cited over six observations in a Form 483 from the FDA.",
-      "source": "Fierce Pharma",
-      "category": "Regulatory",
-      "date": "Nov 24, 2026 7:4",
-      "score": 73
-    },
-    {
-      "title": "Roche opens key early-stage breast cancer market for oral SERDs with Wilserdly FDA nod",
-      "url": "https://www.fiercepharma.com/pharma/roche-opens-key-early-stage-breast-cancer-market-oral-serds-wilserdly-fda-nod",
-      "summary": "Roche’s Wilserdly has become the first oral SERD to be approved by the FDA in early-stage breast cancer, kicking off the drug class’s biggest commercial test yet in a post-surgery market that holds the bulk of its multibillion-dollar sales potential.",
-      "source": "Fierce Pharma",
-      "category": "Regulatory",
-      "date": "Nov 20, 2026 2:2",
-      "score": 73
-    },
-    {
-      "title": "As FDA delay sent Savara stock tumbling, analysts point to potential agency 'bandwidth issues'",
-      "url": "https://www.fiercepharma.com/pharma/fda-delay-sends-savara-stocks-plummeting-analysts-point-agency-bandwidth-issues",
-      "summary": "On Friday, the FDA said it would miss a long-anticipated decision target for Savara's rare lung disease candidate. The delay came with little explanation, sending the biotech's shares tumbling ahead of the weekend, even as analysts estimated that the FDA's own capacity issues could be to blame.",
-      "source": "Fierce Pharma",
-      "category": "Regulatory",
-      "date": "Nov 23, 2026 8:2",
-      "score": 73
-    },
-    {
-      "title": "Regulatory tracker: Novo's Sogroya wins 4th label expansion this year",
-      "url": "https://www.fiercepharma.com/pharma/fierce-pharma-regulatory-tracker-2026-h2",
-      "summary": "In this tracker, Fierce Pharma is recording the regulatory progress of in-market products, including expansions into key geographies and new indications. Some of these updates may not meet the bar for standalone stories, but we think they are still worth mentioning.",
-      "source": "Fierce Pharma",
-      "category": "Regulatory",
-      "date": "Jul 1, 2026 1:33",
-      "score": 73
-    },
-    {
-      "title": "Sanofi inks massive $41B Insmed buyout for post-Dupixent growth drivers",
-      "url": "https://www.fiercebiotech.com/pharma/sanofi-inks-41b-insmed-buyout-post-dupixent-growth-drivers",
-      "summary": "Sanofi has struck a deal to acquire Insmed for $41 billion, securing three commercial and late-phase respiratory assets to offset Dupixent’s looming loss of exclusivity.",
-      "source": "Fierce Biotech",
       "category": "BD/M&A",
-      "date": "Nov 24, 2026 3:0",
+      "date": "Dec 2, 2026 10:3",
       "score": 72
     },
     {
-      "title": "Led by founders of J&J-acquired Intra-Cellular, Ritzey debuts with $112M for DYRK1A inhibitors",
-      "url": "https://www.fiercebiotech.com/biotech/led-founders-jj-acquired-intra-cellular-ritzey-debuts-112m",
-      "summary": "The founder of Intra-Cellular Therapies, which was bought by Johnson &amp; Johnson last year for $14.6 billion, is jumping back into the biotech fray with a new company similarly aimed at signaling pathways in the brain.",
+      "title": "Sanofi faces audit after Pfizer clash exposes culture concerns",
+      "url": "https://www.fiercepharma.com/marketing/sanofi-faces-audit-after-pfizer-clash-exposes-culture-concerns",
+      "summary": "Sanofi has failed to allay a U.K. watchdog’s concerns about its marketing compliance practices, leading an appeal board to order an audit of the organization.",
+      "source": "Fierce Pharma",
+      "category": "BD/M&A",
+      "date": "Dec 3, 2026 6:08",
+      "score": 70
+    },
+    {
+      "title": "NCI debuts repository of over 2,000 patient-derived tumor models in ‘step up’ for oncology research",
+      "url": "https://www.fiercebiotech.com/research/national-cancer-institute-debuts-repository-over-2000-patient-derived-tumor-models",
+      "summary": "The National Cancer Institute has unveiled a repository of more than 2,000 patient-derived cancer models that closely mimic human tumors and could help researchers test experimental therapies ahead of clinical trials.",
+      "source": "Fierce Biotech",
+      "category": "Clinical",
+      "date": "Dec 4, 2026 10:0",
+      "score": 65
+    },
+    {
+      "title": "New Medicare glucose monitoring coverage proposal spooks Dexcom and Abbott investors",
+      "url": "https://www.fiercebiotech.com/medtech/new-medicare-glucose-monitoring-coverage-proposal-spooks-dexcom-and-abbott-investors",
+      "summary": "The US Medicare agency has proposed limiting coverage criteria for continuous glucose monitors (CGMs)—a move that prompted stocks to slide 15% for Dexcom and 4% for Abbott.",
+      "source": "Fierce Biotech",
+      "category": "Clinical",
+      "date": "Dec 6, 2026 4:30",
+      "score": 65
+    },
+    {
+      "title": "'The Top Line': What went down at London Life Sciences Week?",
+      "url": "https://www.fiercebiotech.com/biotech/top-line-what-went-down-london-life-sciences-week",
+      "summary": "The biopharma world descended on London once again in November, and Fierce’s James Waldron and Ben Adams were both there to take the temperature of the industry.",
+      "source": "Fierce Biotech",
+      "category": "Clinical",
+      "date": "Dec 4, 2026 10:2",
+      "score": 65
+    },
+    {
+      "title": "BMS cuts ribbon at new $530M cancer R&D facility in San Diego",
+      "url": "https://www.fiercebiotech.com/biotech/bms-cuts-ribbon-new-530m-rd-home-san-diego",
+      "summary": "Bristol Myers Squibb has opened the doors to its brand-new $530 million R&amp;D campus in San Diego, which will serve as the pharma giant’s flagship facility for cancer-focused scientific discovery.",
+      "source": "Fierce Biotech",
+      "category": "CRO/CDMO",
+      "date": "Dec 4, 2026 9:26",
+      "score": 65
+    },
+    {
+      "title": "Chutes & Ladders—Biogen vet tapped to steer Alnylam through market challenges",
+      "url": "https://www.fiercebiotech.com/biotech/chutes-ladders-biogen-vet-tapped-steer-alnylam-through-rough-waters",
+      "summary": "Biogen's head of North America will become the commercial lead at Alnylam. Novartis' oncology development chief is transitioning again after just 14 months. GSK's oncology leader of six years is heading for BioNTech. And more.",
+      "source": "Fierce Biotech",
+      "category": "Clinical",
+      "date": "Dec 3, 2026 3:53",
+      "score": 65
+    },
+    {
+      "title": "‘Our partners need help’: Why Blackstone is bankrolling Big Pharmas’ R&D budgets",
+      "url": "https://www.fiercebiotech.com/biotech/our-partners-need-help-why-blackstone-bankrolling-big-pharmas-rd-budgets",
+      "summary": "It’s been a busy year for Blackstone Life Sciences (BXLS). As the life sciences private investment platform of Blackstone—which touts itself as the world’s leading alternative asset manager—BXLS has financed some of the biggest deals in Big Pharma.",
       "source": "Fierce Biotech",
       "category": "BD/M&A",
-      "date": "Nov 23, 2026 8:3",
-      "score": 72
+      "date": "Nov 28, 2026 5:1",
+      "score": 65
     },
     {
-      "title": "Lab-grown human organs to support treatment research in new £20M Cambridge hub",
-      "url": "https://www.fiercebiotech.com/medtech/lab-grown-human-organs-support-treatment-research-new-ps20m-cambridge-hub",
-      "summary": "A new £20 million ($26.1 million) Cambridge, England hub has opened where miniature lab-grown human organs will help scientists test next-gen medicines.",
+      "title": "‘Altruistic or opportunistic’: Researchers shed light on how cancer cells fuel their survival",
+      "url": "https://www.fiercebiotech.com/research/altruistic-or-opportunistic-how-cancer-cells-use-surrounding-cells-fuel-their-survival",
+      "summary": "A recent Nature Cancer study from the University of Southern Denmark challenged a longstanding theory of cancer growth, showing that cancer cells unable to produce dTMP tap surrounding cells to fuel their own proliferation.",
       "source": "Fierce Biotech",
       "category": "Clinical",
-      "date": "Nov 30, 2026 2:3",
+      "date": "Dec 3, 2026 11:4",
       "score": 65
     },
     {
-      "title": "Bayer becomes latest Big Pharma to head to Hansoh in $3.3B deal for phase 1 ADC",
-      "url": "https://www.fiercebiotech.com/biotech/bayer-becomes-latest-big-pharma-head-hansoh-33b-deal-phase-1-adc",
-      "summary": "Bayer has become the latest drug giant to turn to Hansoh Pharma for its antibody-drug conjugate expertise.",
+      "title": "Verily Health chief executive hits the exit as CTO Scott Burke takes reins",
+      "url": "https://www.fiercebiotech.com/medtech/verily-health-chief-executive-hits-exit-cto-scott-burke-picks-reins",
+      "summary": "Verily Health’s CEO Stephen Gillett is stepping down for “another opportunity outside the company.”",
       "source": "Fierce Biotech",
       "category": "Clinical",
-      "date": "Nov 25, 2026 10:",
+      "date": "Dec 4, 2026 2:38",
       "score": 65
     },
     {
-      "title": "Schrödinger signs €22M biologics collab with sequencing automation outfit Enpicom",
-      "url": "https://www.fiercebiotech.com/biotech/schrodinger-forms-ties-sequencing-automation-outfit-enpicom-eur22m",
-      "summary": "Computational discovery biotech Schrödinger has finalized a collaboration with sequencing automation company Enpicom in an all-cash deal worth €22 million.",
-      "source": "Fierce Biotech",
-      "category": "BD/M&A",
-      "date": "Nov 25, 2026 9:0",
-      "score": 65
-    },
-    {
-      "title": "FDA issues noncompliance letters to 2 biotechs over lack of trial data reporting",
-      "url": "https://www.fiercebiotech.com/biotech/fda-issues-noncompliance-letters-biotechs-over-lack-trial-data-reporting",
-      "summary": "The FDA has issued two biotechs with noncompliance letters for failure to report clinical trial results.",
+      "title": "China's JeYou raises another megaround via $255M series B to advance 10 clinical-stage programs",
+      "url": "https://www.fiercebiotech.com/biotech/chinas-jeyou-picks-255m-series-b",
+      "summary": "JeYou Pharmaceuticals has secured 1.7 billion yuan ($255 million) in a series B financing round, marking the Shanghai biopharma's second raise of the year.",
       "source": "Fierce Biotech",
       "category": "Clinical",
-      "date": "Nov 24, 2026 6:0",
+      "date": "Dec 3, 2026 4:19",
       "score": 65
     },
     {
-      "title": "‘The potential is there’: BetterLife’s LSD cousin mirrors neuroplasticity in mice without the hallucinations",
-      "url": "https://www.fiercebiotech.com/research/betterlifes-lsd-cousin-mirrors-neuroplasticity-without-hallucinations-mice",
-      "summary": "With the boom in researching psychedelics to treat neurological conditions, scientists have begun to explore ways to alter these drugs to remove the hallucinogenic effects while salvaging the neuroplastic tendencies of these drugs.",
+      "title": "Fierce Biotech Layoff Tracker 2026: Ardelyx trims 20% of staff; Novo shrinks Denmark-based team",
+      "url": "https://www.fiercebiotech.com/biotech/fierce-biotech-layoff-tracker-2026",
+      "summary": "As always, if you know of layoffs occurring at a biotech, please reach out to the Fierce Biotech editorial team.",
       "source": "Fierce Biotech",
       "category": "Clinical",
-      "date": "Nov 24, 2026 11:",
+      "date": "Dec 23, 2025 10:",
       "score": 65
     },
     {
-      "title": "DiaMedica shares signs that drug extends pregnancy in fetal growth restriction trial",
-      "url": "https://www.fiercebiotech.com/biotech/diamedica-shares-signs-drug-extends-pregnancy-fetal-growth-restriction-trial",
-      "summary": "DiaMedica Therapeutics has shared phase 2 results in severe early-onset fetal growth restriction, reporting that most participants with known delivery dates remained pregnant longer than expected.",
+      "title": "Lemba debuts with RNA-silencing platform, plan for series of spinouts",
+      "url": "https://www.fiercebiotech.com/biotech/lemba-debuts-rna-silencing-platform-spinout-plans",
+      "summary": "Lemba Therapeutics has emerged from stealth with a platform approach designed to fight \"trained immunity\" and a spinout called Maruva Therapeutics.",
       "source": "Fierce Biotech",
       "category": "Clinical",
-      "date": "Nov 24, 2026 9:3",
+      "date": "Dec 3, 2026 9:10",
       "score": 65
     },
     {
-      "title": "Why Iambic’s CEO believes preclinical cancer therapy could be ‘holy grail’ for CDK inhibitors",
-      "url": "https://www.fiercebiotech.com/research/iambic-ceo-says-they-have-holy-grail-cdk-inhibitors-cancer-therapies",
-      "summary": "Fresh off a $150 million IPO, Iambic Therapeutics has unveiled preclinical data for a potential challenger in one of oncology's most competitive drug classes: cyclin-dependent kinases.",
+      "title": "Novo opens $250M AI-focused R&D facility in Waltham alongside incubator program",
+      "url": "https://www.fiercebiotech.com/biotech/novo-opens-250m-ai-focused-rd-facility-alongside-incubator-program",
+      "summary": "Novo has become the latest European pharma to expand its R&amp;D presence in Massachusetts, while also unveiling a global program to nurture new biotechs.",
+      "source": "Fierce Biotech",
+      "category": "CRO/CDMO",
+      "date": "Dec 3, 2026 9:59",
+      "score": 65
+    },
+    {
+      "title": "Ardelyx cuts 20% of staff in $60M reorg as it doubles down on Ibsrela",
+      "url": "https://www.fiercebiotech.com/pharma/ardelyx-cuts-20-staff-60m-reorg-it-doubles-down-ibsrela",
+      "summary": "Just as Ardelyx appeared to be finding its footing after a bruising outlook reset, the biopharma has launched a reorganization that will lay off 20% of its workforce.",
       "source": "Fierce Biotech",
       "category": "Clinical",
-      "date": "Nov 23, 2026 11:",
+      "date": "Dec 3, 2026 10:1",
       "score": 65
     },
     {
-      "title": "‘We’ve been a quiet company’: Why viral biotech Vyriad attracts Big Pharmas despite low profile",
-      "url": "https://www.fiercebiotech.com/biotech/vyriad-tells-fierce-how-it-manages-quietly-attract-big-pharmas",
-      "summary": "Vyriad's leadership may describe the biotech as a “very quiet company” when compared to some of its more buzzy peers, but the drug developer's partnerships speak for themselves.",
-      "source": "Fierce Biotech",
-      "category": "BD/M&A",
-      "date": "Oct 8, 2026 9:01",
-      "score": 65
-    },
-    {
-      "title": "GE HealthCare launches ViewPoint Ultra to simplify ultrasound workflows",
-      "url": "https://www.fiercebiotech.com/medtech/ge-healthcare-launches-viewpoint-ultra-simplify-ultrasound-workflows",
-      "summary": "GE HealthCare has launched ViewPoint Ultra, an ultrasound workflow solution designed to help health systems standardize clinical documentation and reporting across sites and departments while supporting specialized individual care needs.",
+      "title": "Ono Pharma ‘remains committed’ to Alzheimer’s pill despite phase 2 fail",
+      "url": "https://www.fiercebiotech.com/biotech/ono-pharma-remains-committed-alzheimers-pill-despite-phase-2-fail",
+      "summary": "Ono Pharmaceuticals’ epigenetic regulator has missed the key goal of a phase 2 study in Alzheimer’s disease, but the company said it “remains committed” to the therapy.",
       "source": "Fierce Biotech",
       "category": "Clinical",
-      "date": "Nov 24, 2026 5:2",
+      "date": "Dec 3, 2026 5:12",
       "score": 65
     },
     {
-      "title": "Exicure expands work into Parkinson’s with X-CUE smart glasses",
-      "url": "https://www.fiercebiotech.com/medtech/exicure-expands-work-parkinsons-x-cue-smart-glasses",
-      "summary": "Exicure is partnering with NeuroQ Biologics and the South Korean medtech company Laonz to expand its business into medical device technologies designed to assist patients with Parkinson’s disease.",
+      "title": "US life sciences real estate rebounds due to early-stage biotech, manufacturing: report",
+      "url": "https://www.fiercebiotech.com/biotech/us-life-sciences-real-estate-rebounds-largely-due-early-stage-biotech-manufacturing",
+      "summary": "Following years of occupancy decline in the U.S.’ biggest biotech hubs, some of the vigor began to return to the life sciences real estate market in 2026, according to a new report.",
       "source": "Fierce Biotech",
-      "category": "Clinical",
-      "date": "Nov 24, 2026 2:4",
+      "category": "CRO/CDMO",
+      "date": "Dec 2, 2026 4:05",
       "score": 65
     },
     {
-      "title": "Fierce Biotech Fundraising Tracker '26: Ritzey reveals $112.5M; VitriVax scores $87M",
-      "url": "https://www.fiercebiotech.com/biotech/fierce-biotech-fundraising-tracker-26",
-      "summary": "The Fierce Biotech Fundraising Tracker records venture capital rounds of $50 million or more secured by biotechs.",
+      "title": "VDyne picks up $167M to boost valve replacement tech",
+      "url": "https://www.fiercebiotech.com/medtech/vdyne-picks-167m-boost-valve-replacement-tech",
+      "summary": "VDyne has nabbed $167 million to advance its TriNova Transcatheter Tricuspid Valve Replacement system to treat tricuspid regurgitation, a condition where the heart’s tricuspid valve does not close properly and allows blood to flow backward.",
       "source": "Fierce Biotech",
       "category": "Clinical",
-      "date": "Dec 22, 2025 3:3",
+      "date": "Dec 3, 2026 1:50",
       "score": 65
     }
   ]
